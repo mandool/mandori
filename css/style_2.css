@@ -211,7 +211,8 @@ nav.scrolled {
 
 }
 
-.project img {
+.project img,
+.project video {
     max-width: 100%;
     display: block;
     margin-top: 0;
